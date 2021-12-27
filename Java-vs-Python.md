@@ -16,10 +16,20 @@ This is not a "feeling" but a fact and you can find it in official python <a hre
 The running time of the algorithms in java:<br><br>
 ![times](https://github.com/noamv2/Directed-Graphs/blob/master/pics/javaT.jpeg) <br>
 
-We gave the tsp its own table since we want to test several cases 
+We gave the tsp its table since we want to test several cases 
 ![pic](https://github.com/noamv2/Directed-Graphs/blob/master/pics/rJavaTsp.jpeg)
 
 <h3>Python times</h3>
 
+The running time of the algorithms in java:<br><br>
+![pic](https://github.com/noamv2/Directed-Graphs/blob/master/pics/pyT.jpeg)<br>
+
+Here as well we gave the Tsp its own table <br>
+![pic](https://github.com/noamv2/Directed-Graphs/blob/master/pics/ptsp.jpeg)<br>
+
+
 <h3>Comparasion</h3>
+It's easy to notice that the java implementation beat python in any test. Since we <br> implemented the graphs and algorithms the same in both languages, we can attribute this difference to the relative slowness of python. <br>
+For example, in both implementations, we are heavily using arrays and their counterparts in python - list. However, List is known 
+to perform poorly when operating on a large data set (<i>e.g<i>: a graph with 100,000 nodes), which often occurred during our tests.
 
